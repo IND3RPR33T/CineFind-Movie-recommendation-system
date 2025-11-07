@@ -1,0 +1,16 @@
+/* src/components/LiquidEther.css */
+
+.liquid-ether-container {
+  /* This makes it a fullscreen background */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+
+  /* This puts it *behind* all your other content */
+  z-index: -1;
+
+  overflow: hidden;
+  touch-action: none;
+}
